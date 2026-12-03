@@ -251,21 +251,21 @@ export default function Home() {
               </div>
 
               <h1 className="mt-6 text-4xl sm:text-5xl md:text-7xl font-extrabold leading-[1.02] tracking-tight text-white">
-                Freedom must go
+                Rescue is the beginning.
                 <br />
-                <span className="text-white">beyond rescue.</span>
+                <span className="text-white">A self-reliant future</span>
                 <br />
                 <span className="bg-gradient-to-r from-red-500 via-red-400 to-orange-300 bg-clip-text text-transparent drop-shadow-[0_0_16px_rgba(239,68,68,0.35)]">
-                  Freedom that lasts.
+                  is the goal.
                 </span>
               </h1>
 
               <p className="mt-6 text-base sm:text-lg md:text-xl text-gray-200/95 max-w-2xl leading-relaxed">
-                The Global Anti Human Trafficking Organization works to prevent
-                trafficking and help people move from danger towards safety,
-                recovery and opportunity. Our commitment is to rescue, protect,
-                restore and empower—through trusted reporting, coordinated action
-                and support that continues after a person returns home.
+                GAHTO works to prevent human trafficking, bring people in danger
+                to safety, and stand with survivors as they rebuild. We rescue,
+                protect, restore and empower through trusted reporting,
+                coordinated action and support that continues beyond the journey
+                home, towards dignity, opportunity and self-reliance.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
