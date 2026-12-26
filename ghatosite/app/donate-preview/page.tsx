@@ -36,6 +36,12 @@ const supportExamples = [
     alt: "Digital camera and photography accessories",
   },
   {
+    title: "Printing and embroidery",
+    examples: "Monogram and embroidery machines, large-format printing machines, and related supplies for practical training or enterprise.",
+    image: "/images/donate-printing-preview.png",
+    alt: "Commercial monogram embroidery machine beside a large-format printer",
+  },
+  {
     title: "Skills and opportunities",
     examples: "Free classes, apprenticeships, mentorship, workspace, professional services and job introductions.",
     image: "/images/donate-training-preview.png",
@@ -255,7 +261,7 @@ export default function DonatePreviewPage() {
             </div>
           </div>
 
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {supportExamples.map(({ title, examples, image, alt }) => (
               <div key={title} className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm">
                 <Image src={image} alt={alt} width={1536} height={1024} className="aspect-[4/3] w-full object-cover" />
